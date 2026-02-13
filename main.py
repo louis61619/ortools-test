@@ -1,0 +1,3 @@
+from lib.printer import NursesPartialSolutionPrinter
+
+print(NursesPartialSolutionPrinter)
